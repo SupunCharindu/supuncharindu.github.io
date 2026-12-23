@@ -1,16 +1,25 @@
-# React + Vite
+# Supun Fernando
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+My portfolio: websites, motion and art. Live at https://supuncharindu.github.io
 
-Currently, two official plugins are available:
+Built with React and Vite. The logo, the font and the animations were made for this site, with Claude.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## Run it
 
-## React Compiler
+```
+npm install
+npm run dev
+```
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## Where things are
 
-## Expanding the ESLint configuration
+- `src/content/` has the email, links and the pieces in "Art and motion". Most changes happen here.
+- `src/pages/` has one file for each page.
+- `src/components/` has the parts that pages share.
+- `src/motion/` has the animations.
+- `src/intro/` has the opening animation.
+- `src/index.css` has the colours and fonts, and `src/App.css` has the layout.
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+Every push to `main` puts the site online.
+
+The Supun Display font and the logo are not free to reuse. See `src/assets/fonts/LICENSE.txt`.

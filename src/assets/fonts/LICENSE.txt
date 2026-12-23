@@ -1,0 +1,11 @@
+Supun Display, version 1.000
+Copyright (c) 2026 Supun Charindu Fernando. All rights reserved.
+
+This typeface was designed for Supun Charindu Fernando and made with Claude,
+an AI tool, from his logo and to his direction.
+
+1. The font files (TTF, WOFF2 and any other format) may not be copied, sold,
+   changed, converted or shared without written permission from the owner.
+2. Documents, images, videos and websites made with the font by the owner may
+   be viewed and shared freely. A PDF may carry the font inside it.
+3. The font is provided as it is, without any warranty.
