@@ -4,7 +4,7 @@ export const site = {
   github: 'https://github.com/SupunCharindu',
   live: 'https://supuncharindu.github.io',
   code: 'https://github.com/SupunCharindu/supuncharindu.github.io',
-  photo: null, // put photo.jpg in the public folder and write '/photo.jpg' here
+  photo: '/photo.jpg',
 }
 
 export const links = [
