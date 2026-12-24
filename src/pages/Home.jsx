@@ -1,9 +1,9 @@
 import Gallery from '../components/Gallery.jsx'
+import MiniSite from '../components/MiniSite.jsx'
 import Photo from '../components/Photo.jsx'
 import step1 from '../assets/shapes/fold-step1.svg'
 import step2 from '../assets/shapes/fold-step2.svg'
 import step3 from '../assets/shapes/fold-red.svg'
-import Logo from '../intro/Logo.jsx'
 import LetterDrawing from '../motion/LetterDrawing.jsx'
 import NameTiles from '../motion/NameTiles.jsx'
 
@@ -25,11 +25,7 @@ export default function Home({ ready, playAgain }) {
 
         <article className="feature">
           <a href="/case-study/" className="feature-picture" tabIndex="-1" aria-hidden="true">
-            <div className="mini-site">
-              <div className="mini-logo"><Logo width="100%" /></div>
-              <div className="mini-hero"><NameTiles ready /></div>
-              <p className="mini-words">Websites, motion and art.</p>
-            </div>
+            <MiniSite />
           </a>
           <div className="feature-words">
             <h3 className="title">This portfolio</h3>
