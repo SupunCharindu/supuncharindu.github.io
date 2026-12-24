@@ -369,7 +369,7 @@ html:has(.viewer[open]) { overflow: hidden; }
 .footer .display { font-size: clamp(72px, 12.5vw, 180px); }
 .footer a, .footer a:hover { color: var(--black); }
 .footer a:hover { text-decoration-thickness: 5px; }
-.footer-email { align-self: flex-start; padding: 8px 0; font-size: clamp(26px, 3.2vw, 44px); font-weight: 600; line-height: 1.2; text-decoration-thickness: 3px; text-underline-offset: 8px; }
+.footer-email { align-self: flex-start; padding: 8px 0; font-size: clamp(min(26px, 6.6vw), 3.2vw, 44px); font-weight: 600; line-height: 1.2; text-decoration-thickness: 3px; text-underline-offset: 8px; }
 .footer-end { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-end; gap: 28px; padding-top: 72px; }
 .footer-logo { width: 140px; aspect-ratio: 2029.5 / 922.9; }
 .footer-links { display: flex; gap: 32px; font-weight: 600; }

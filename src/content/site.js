@@ -1,6 +1,6 @@
 // Change these and every page follows.
 export const site = {
-  email: 'hello@example.com', // demo address, change before sharing the site
+  email: 'supuncharindu18@gmail.com',
   github: 'https://github.com/SupunCharindu',
   live: 'https://supuncharindu.github.io',
   code: 'https://github.com/SupunCharindu/supuncharindu.github.io',
