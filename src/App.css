@@ -274,20 +274,22 @@
 .marquee { position: absolute; color: var(--black); left: 50%; top: 50%; width: 900px; transform: translate(-50%, -50%) rotate(-21.8deg); }
 .marquee p { width: max-content; font: 400 112px/0.96 var(--display); white-space: pre; }
 
-/* Motion: 12 columns. The pieces take their size from the tile they are in. */
+/* Motion: 12 columns */
 .motion-grid { display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); gap: 56px 24px; color: var(--white); }
-.motion-grid figure { grid-column: span var(--columns); }
-.motion-grid .frame { height: clamp(300px, 33vw, 800px); container-type: size; }
+.motion-grid figure { position: relative; grid-column: span var(--columns); }
+.motion-grid .frame { height: clamp(300px, 33vw, 800px); }
 .motion-grid figcaption { display: flex; justify-content: space-between; gap: 16px; padding-top: 14px; font-size: 18px; line-height: 1.35; }
 .motion-grid b { font-weight: 600; }
-.motion-grid .unfold { padding: 15cqmin; }
+/* fit: the piece takes its size from the box it is in */
+.fit { container-type: size; }
+.fit .unfold { padding: 15cqmin; }
 /* a piece as wide as the page is lower than the others */
 .motion-grid .is-full .frame { height: clamp(220px, 26vw, 380px); }
 /* the ribbon unrolls far below the letter, so the letter leaves room for it */
-.motion-grid .uncurl { left: calc(50% - 28cqh); top: 7%; height: 59%; }
-.motion-grid .alphabet span { font-size: 79cqmin; }
-.motion-grid .marquee { width: hypot(100cqw, 100cqh); }
-.motion-grid .marquee p { font-size: calc(6cqw + 15cqh); }
+.fit .uncurl { left: calc(50% - 28cqh); top: 7%; height: 59%; }
+.fit .alphabet span { font-size: 79cqmin; }
+.fit .marquee { width: hypot(100cqw, 100cqh); }
+.fit .marquee p { font-size: calc(6cqw + 15cqh); }
 
 .motion-grid .motion-intro { grid-column: 1 / -1; }
 .motion-intro .frame { height: clamp(230px, 50vw, 720px); }
@@ -308,6 +310,32 @@
   .motion-grid .frame { height: auto; aspect-ratio: 7 / 6; }
   .motion-grid .is-half .frame { aspect-ratio: 4 / 5; }
   .motion-grid .is-full .frame { height: auto; aspect-ratio: 7 / 4; }
+}
+
+/* An invisible button over the whole tile and its name */
+.open-piece { position: absolute; inset: 0; width: 100%; padding: 0; background: none; color: var(--white); }
+figure:has(.open-piece:hover) b { text-decoration: underline 2px; text-underline-offset: 5px; }
+
+/* One piece, large, over the whole screen */
+html:has(.viewer[open]) { overflow: hidden; }
+.viewer { width: 100%; max-width: none; height: 100dvh; max-height: none; margin: 0; padding: 28px var(--margin) 36px; border: 0; background: var(--black); color: var(--white); }
+.viewer[open] { display: flex; flex-direction: column; gap: 24px; }
+.viewer .frame { flex: 1 0 200px; height: auto; }
+.viewer .frame:has(video) { background: var(--black); }
+.viewer video { object-fit: contain; }
+.viewer-row { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-end; gap: 20px 56px; }
+.viewer-words { display: flex; flex-direction: column; gap: 10px; }
+.viewer-buttons { display: flex; gap: 12px; }
+.button-red { background: var(--red); color: var(--black); }
+.button-red:hover { background: var(--white); }
+.button-red:focus-visible { outline-color: var(--white); }
+/* On a touch screen the hover colour stays after a tap, so leave it out */
+@media (hover: none) {
+  .viewer .button-light:hover { background: var(--white); }
+  .viewer .button-red:hover { background: var(--red); }
+}
+@media (max-width: 760px) {
+  .viewer { padding: 16px 20px 24px; }
 }
 
 /* Home: about */
