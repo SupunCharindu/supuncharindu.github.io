@@ -3,6 +3,11 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <!-- Page transitions. Here and not in index.css, because the browser checks this before a fast CSS file is applied. -->
+    <style>
+      @view-transition { navigation: auto; }
+      @media (prefers-reduced-motion: reduce) { @view-transition { navigation: none; } }
+    </style>
     <title>Web. Supun Fernando</title>
     <meta name="description" content="Sites and apps designed and built by Supun Fernando, from the first sketch to the live link." />
     <link rel="canonical" href="https://supuncharindu.github.io/web/" />

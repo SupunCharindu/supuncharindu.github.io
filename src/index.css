@@ -42,8 +42,7 @@ a { color: var(--black); }
 a:hover { color: var(--dark-red); }
 :focus-visible { outline: 3px solid currentColor; outline-offset: 4px; }
 
-/* The next page comes in along the fold, at 21.8 degrees */
-@view-transition { navigation: auto; }
+/* The next page comes in along the fold, at 21.8 degrees. Each HTML file turns this on with @view-transition. */
 ::view-transition-old(root) { animation: none; }
 ::view-transition-new(root) { animation: fold-in 0.6s var(--ease); mix-blend-mode: normal; }
 @keyframes fold-in {
@@ -53,5 +52,4 @@ a:hover { color: var(--dark-red); }
 
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
-  @view-transition { navigation: none; }
 }
