@@ -1,8 +1,22 @@
 # Supun Fernando
 
-My portfolio: websites, motion and art. Live at https://supuncharindu.github.io
+My portfolio: websites, motion and art, built around one folded letter.
 
-Built with React and Vite. The logo, the font and the animations were made for this site, with Claude.
+**[See it live](https://supuncharindu.github.io)** · [Read the case study](https://supuncharindu.github.io/case-study/)
+
+![The Supun Fernando portfolio](public/share.png)
+
+## What is in it
+
+- **An opening animation drawn in code.** 11 KB instead of a 2 MB video.
+- **Its own typeface,** Supun Display, with curls that come from Sinhala script.
+- **Motion you can stop.** One button pauses it, and it starts still if your device asks for less motion.
+- **Works from a keyboard** and on screens from 320px wide.
+
+## Built with
+
+React, Vite, plain CSS and SVG. No animation library.
+Designed and directed by me, and built with the help of Claude, an AI tool.
 
 ## Run it
 
@@ -13,13 +27,17 @@ npm run dev
 
 ## Where things are
 
-- `src/content/` has the email, the links and the work on the Web, Motion and Art pages. Most changes happen here.
-- `src/pages/` has one file for each page.
-- `src/components/` has the parts that pages share.
-- `src/motion/` has the animations.
-- `src/intro/` has the opening animation.
-- `src/index.css` has the colours and fonts, and `src/App.css` has the layout.
+| Folder | What it has |
+| --- | --- |
+| `src/content/` | The email, the links and the work on each page |
+| `src/pages/` | One file for each page |
+| `src/components/` | Parts that pages share |
+| `src/motion/` | The animations |
+| `src/intro/` | The opening animation |
 
 Every push to `main` puts the site online.
 
-The Supun Display font and the logo are not free to reuse. See `src/assets/fonts/LICENSE.txt`.
+## License
+
+The Supun Display font and the logo are not free to reuse.
+See [the font license](src/assets/fonts/LICENSE.txt).
