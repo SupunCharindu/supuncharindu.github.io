@@ -51,6 +51,8 @@ export default function Home({ ready, playAgain }) {
             <button type="button" className="text-button" onClick={playAgain}>Play it again</button>
           </article>
         </div>
+
+        <a href="/web/" className="text-button">See all web work</a>
       </section>
 
       <Gallery />

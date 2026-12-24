@@ -26,6 +26,10 @@ export default function Gallery() {
           </figure>
         ))}
       </div>
+      <div className="gallery-links">
+        <a href="/motion/" className="text-button">See all motion</a>
+        <a href="/art/" className="text-button">See all art</a>
+      </div>
     </section>
   )
 }

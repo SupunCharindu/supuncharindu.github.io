@@ -13,7 +13,7 @@ npm run dev
 
 ## Where things are
 
-- `src/content/` has the email, links and the pieces in "Art and motion". Most changes happen here.
+- `src/content/` has the email, the links and the work on the Web, Motion and Art pages. Most changes happen here.
 - `src/pages/` has one file for each page.
 - `src/components/` has the parts that pages share.
 - `src/motion/` has the animations.

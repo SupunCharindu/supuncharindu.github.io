@@ -260,6 +260,9 @@
 .gallery { display: flex; flex-direction: column; gap: 56px; padding-inline: 0; }
 .gallery-top { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-end; gap: 28px; padding: 0 var(--margin); }
 .strip { display: flex; gap: 24px; overflow-x: auto; padding: 0 var(--margin) 24px; scrollbar-width: thin; scrollbar-color: #8A8B92 var(--black); }
+.gallery-links { display: flex; flex-wrap: wrap; gap: 12px 40px; padding: 0 var(--margin); }
+.gallery-links .text-button { color: var(--white); }
+.gallery-links .text-button:hover { color: var(--red); }
 .strip:focus-visible { outline-offset: -3px; }
 .strip figure { flex: none; max-width: 82vw; }
 .strip figcaption { padding-top: 14px; font-size: 18px; }

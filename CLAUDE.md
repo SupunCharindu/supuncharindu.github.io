@@ -15,15 +15,16 @@ There are no automated tests, so check changes in the browser.
 
 ## Where things are
 
-- `src/content/`: data. `site.js` has the email, links and photo. `gallery.jsx` has the "Art and motion" pieces.
+- `src/content/`: data. `site.js` has the email, links, menu and photo. `projects.jsx` has the Web page, `gallery.jsx` the Motion page and "Art and motion" on the home page, `art.jsx` the Art page. An entry with `soon` is a placeholder.
 - `src/pages/`: one file for each page
-- `src/components/`: parts that pages share
+- `src/components/`: parts that pages share. `Viewer.jsx` shows one piece large. `ProjectPictures.jsx`, `MotionPictures.jsx` and `ArtPictures.jsx` have the placeholder pictures.
 - `src/motion/`: animations
 - `src/intro/`: the opening animation
 - `src/index.css`: colours and fonts. `src/App.css`: layout.
-- `public/`: images and videos
+- `public/`: images and videos. Drawings go in `public/art/`.
 
-Each page has its own HTML file (`index.html`, `about/index.html`,
+Each page has its own HTML file (`index.html`, `web/index.html`,
+`motion/index.html`, `art/index.html`, `about/index.html`,
 `case-study/index.html`, `404.html`). Its `data-page` picks the page in
 `src/App.jsx`. A new page also goes in `vite.config.js`.
 
