@@ -129,7 +129,6 @@
 }
 
 .page-body { padding: 40px var(--margin) 130px; }
-.on-white { background: var(--white); }
 .soon { position: absolute; left: 0; top: 0; padding: 8px 16px; background: var(--black); color: var(--white); font-size: 17px; font-weight: 600; line-height: 1.4; }
 .on-black > .soon, .paper-black > .soon { background: var(--white); color: var(--black); }
 @media (max-width: 760px) {
@@ -168,21 +167,19 @@
 .your-site-words { position: absolute; left: 7%; bottom: 8%; width: min-content; min-width: 4.6em; color: var(--white); font-size: 13cqw; line-height: 0.92; }
 .your-site:hover .your-site-words { text-decoration: underline 0.05em; text-underline-offset: 0.12em; }
 
+/* On its own, the tile is a low banner across the page */
+@media (min-width: 761px) {
+  .your-site:only-child { grid-column: 1 / -1; aspect-ratio: auto; height: clamp(260px, 32vw, 460px); container-type: size; }
+  .your-site:only-child .your-site-mark { left: 64%; font-size: 135cqh; }
+  .your-site:only-child .your-site-words { left: 4%; font-size: 26cqh; }
+}
+
 @media (max-width: 760px) {
   .project-large, .projects { grid-template-columns: minmax(0, 1fr); }
   .project-facts { padding-top: 36px; }
   .projects { gap: 72px; margin-top: 72px; }
   .projects > :nth-child(even) { margin-top: 0; }
 }
-
-/* Web: drawn pictures for projects that are not built yet */
-.sketch { position: absolute; left: 11%; top: 15%; width: 104%; height: 100%; overflow: hidden; container-type: inline-size; }
-.sketch-title { padding: 5% 5% 0; font: 400 13cqw/0.9 var(--display); text-transform: lowercase; }
-.sketch-books { position: absolute; left: 5%; right: 0; bottom: 14%; height: 58%; display: flex; align-items: flex-end; gap: 1%; }
-.sketch-days { position: absolute; left: 5%; right: 0; top: 34%; height: 50%; display: grid; grid-template: repeat(5, 1fr) / repeat(7, 1fr); gap: 1.2%; }
-.sketch-days .is-cut { clip-path: polygon(0 0, 100% 0, 100% 60%, 0 100%); }
-.sketch-months { position: absolute; left: 5%; right: 8%; bottom: 13%; height: 56%; display: flex; align-items: flex-end; gap: 2%; }
-.sketch-months span { flex: 1; clip-path: polygon(0 18%, 100% 0, 100% 100%, 0 100%); }
 
 /* Home: hero */
 .name { display: grid; grid-template-columns: repeat(5, 1fr); height: 100%; }
@@ -303,10 +300,6 @@
 .intro-steps { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); align-items: center; gap: 5%; height: 100%; padding: 0 8%; }
 .intro-steps img { width: 100%; height: auto; filter: brightness(0); }
 
-.turning { display: flex; height: 100%; }
-.turning div { flex: 1; display: grid; place-items: center; overflow: hidden; container-type: inline-size; }
-.turning span { font: 400 108cqw/1 var(--display); }
-
 @media (max-width: 760px) {
   .motion-grid { gap: 36px 16px; }
   .motion-grid figure { grid-column: 1 / -1; }
@@ -318,6 +311,8 @@
 
 /* Art: columns, each drawing in its own shape */
 .art-columns { columns: 3; column-gap: 28px; }
+/* two columns until there is a third drawing */
+.art-columns:not(:has(figure:nth-of-type(3))) { columns: 2; }
 .art-columns figure { position: relative; margin-bottom: 48px; break-inside: avoid; }
 .art-columns .open-piece { color: var(--black); }
 .sheet { position: relative; display: flex; align-items: center; justify-content: center; aspect-ratio: var(--ratio); overflow: hidden; container-type: inline-size; }
@@ -325,10 +320,6 @@
 .sheet .letter-drawing { width: 74%; height: auto; }
 .alphabet-sheet { position: absolute; inset: 7%; color: var(--black); font: 400 19cqw/1 var(--display); }
 .alphabet-sheet span { display: block; }
-.art-letter { position: absolute; color: var(--ink); font: 400 1em/1 var(--display); white-space: pre; }
-.art-letter.is-outline, .art-letter.is-hatch { color: transparent; -webkit-text-stroke: 0.6cqw var(--ink); }
-.art-letter.is-hatch { background: repeating-linear-gradient(var(--angle), var(--ink) 0 0.55cqw, transparent 0.55cqw 2.8cqw); -webkit-background-clip: text; background-clip: text; }
-.poster-slope { position: absolute; inset: 0; background: var(--red); clip-path: polygon(0 62%, 100% 33.4%, 100% 100%, 0 100%); }
 @media (max-width: 760px) {
   .art-columns { columns: 2; column-gap: 16px; }
   .art-columns figure { margin-bottom: 28px; }

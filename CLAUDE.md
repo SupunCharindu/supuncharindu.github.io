@@ -15,9 +15,9 @@ There are no automated tests, so check changes in the browser.
 
 ## Where things are
 
-- `src/content/`: data. `site.js` has the email, links, menu and photo. `projects.jsx` has the Web page, `gallery.jsx` the Motion page and "Art and motion" on the home page, `art.jsx` the Art page. An entry with `soon` is a placeholder.
+- `src/content/`: data. `site.js` has the email, links, menu and photo. `projects.jsx` has the Web page, `gallery.jsx` the Motion page and "Art and motion" on the home page, `art.jsx` the Art page. An entry with `soon` is not finished: it gets a label and does not open.
 - `src/pages/`: one file for each page
-- `src/components/`: parts that pages share. `Viewer.jsx` shows one piece large. `ProjectPictures.jsx`, `MotionPictures.jsx` and `ArtPictures.jsx` have the placeholder pictures.
+- `src/components/`: parts that pages share. `Viewer.jsx` shows one piece large. `MotionPictures.jsx` and `ArtPictures.jsx` have pictures made in code.
 - `src/motion/`: animations
 - `src/intro/`: the opening animation
 - `src/index.css`: colours and fonts. `src/App.css`: layout.

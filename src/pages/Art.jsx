@@ -17,7 +17,7 @@ export default function Art() {
 
   return (
     <>
-      <PageTop title="Art" text="Drawings and lettering, on paper and on screen." tone="black" />
+      <PageTop title="Art" text="Letters, drawn one curve at a time." tone="black" />
       <section className="page-body on-grey" aria-label="Drawings">
         <div className="art-columns">
           {art.map((drawing) => (

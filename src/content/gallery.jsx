@@ -1,4 +1,3 @@
-import { LoopPicture, StingPicture } from "../components/MotionPictures.jsx";
 import Alphabet from "../motion/Alphabet.jsx";
 import Marquee from "../motion/Marquee.jsx";
 import Uncurl from "../motion/Uncurl.jsx";
@@ -23,8 +22,6 @@ export const gallery = [
     text: "A bouncing ball that changes colour as it lands." },
   { name: "Marquee", kind: "Code", width: 380, columns: 8, half: true, paper: "red", Piece: Marquee,
     text: "Rows of words that slide past each other." },
-  { name: "Alphabet", kind: "Code", width: 300, columns: 7, paper: "white", Piece: Alphabet,
+  { name: "Alphabet", kind: "Code", width: 300, columns: 12, paper: "white", Piece: Alphabet,
     text: "Letters from Supun Display, one after another." },
-  { name: "Next loop", kind: "Loop", columns: 5, paper: "white", Piece: LoopPicture, soon: "Coming next" },
-  { name: "Logo sting", kind: "Sting", columns: 12, paper: "white", Piece: StingPicture, soon: "Coming next" },
 ];
