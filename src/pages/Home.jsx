@@ -62,7 +62,7 @@ export default function Home({ ready, playAgain }) {
       <section className="about-short">
         <div>
           <h2 className="statement">Self-taught web developer from Sri Lanka, living in Bydgoszcz, Poland.</h2>
-          <p>I make websites, motion graphics and drawings. This is the one place where all of it lives.</p>
+          <p>I make websites, motion graphics and art. This is the one place where all of it lives.</p>
           <a href="/about/" className="text-button">More about me</a>
         </div>
         <Photo />

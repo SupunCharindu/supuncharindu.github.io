@@ -33,9 +33,10 @@ export default function App({ page }) {
 
   return (
     <>
-      {page === 'home' && !target && <IntroLoader logoRef={logo} onReveal={reveal} />}
       <a href="#main" className="skip-link">Skip to content</a>
       <Header logoRef={logo} />
+      {/* after Header, so the logo is there for the intro to fly to */}
+      {page === 'home' && !target && <IntroLoader logoRef={logo} onReveal={reveal} />}
       <main id="main">
         <Page ready={ready} playAgain={playAgain} />
       </main>
