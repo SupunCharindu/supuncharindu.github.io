@@ -8,7 +8,15 @@ export default defineConfig({
   build: {
     rollupOptions: {
       // one entry for each page of the site
-      input: ['index.html', 'case-study/index.html', 'about/index.html', '404.html'],
+      input: [
+        'index.html',
+        'web/index.html',
+        'motion/index.html',
+        'art/index.html',
+        'case-study/index.html',
+        'about/index.html',
+        '404.html',
+      ],
     },
   },
 })

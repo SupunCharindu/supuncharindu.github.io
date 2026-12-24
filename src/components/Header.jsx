@@ -2,7 +2,7 @@ import { useEffect, useState } from 'react'
 import { links } from '../content/site.js'
 import Logo from '../intro/Logo.jsx'
 
-export default function Header({ logoRef }) {
+export default function Header({ logoRef, page }) {
   const [open, setOpen] = useState(false)
 
   useEffect(() => {
@@ -28,7 +28,12 @@ export default function Header({ logoRef }) {
       </button>
       <nav id="menu" aria-label="Main" className={open ? 'nav is-open' : 'nav'}>
         {links.map((link) => (
-          <a key={link.label} href={link.href} onClick={() => setOpen(false)}>
+          <a
+            key={link.label}
+            href={link.href}
+            aria-current={link.href === `/${page}/` ? 'page' : undefined}
+            onClick={() => setOpen(false)}
+          >
             {link.label}
           </a>
         ))}

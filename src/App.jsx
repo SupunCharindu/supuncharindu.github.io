@@ -4,12 +4,23 @@ import Header from './components/Header.jsx'
 import { playIntro } from './intro/intro.js'
 import IntroLoader from './intro/IntroLoader.jsx'
 import About from './pages/About.jsx'
+import Art from './pages/Art.jsx'
 import CaseStudy from './pages/CaseStudy.jsx'
 import Home from './pages/Home.jsx'
+import Motion from './pages/Motion.jsx'
 import NotFound from './pages/NotFound.jsx'
+import Web from './pages/Web.jsx'
 import './App.css'
 
-const pages = { home: Home, 'case-study': CaseStudy, about: About, 'not-found': NotFound }
+const pages = {
+  home: Home,
+  web: Web,
+  motion: Motion,
+  art: Art,
+  'case-study': CaseStudy,
+  about: About,
+  'not-found': NotFound,
+}
 
 // Each html file says which page it is with data-page="..."
 // A link such as /#work goes straight to its section, without the intro
@@ -34,7 +45,7 @@ export default function App({ page }) {
   return (
     <>
       <a href="#main" className="skip-link">Skip to content</a>
-      <Header logoRef={logo} />
+      <Header logoRef={logo} page={page} />
       {/* after Header, so the logo is there for the intro to fly to */}
       {page === 'home' && !target && <IntroLoader logoRef={logo} onReveal={reveal} />}
       <main id="main">

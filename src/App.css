@@ -62,6 +62,7 @@
 .header-logo { width: clamp(120px, 11vw, 158px); }
 .nav { display: flex; gap: 36px; font-weight: 600; }
 .nav a { padding: 10px 0; text-decoration: none; }
+.nav a[aria-current] { text-decoration: underline 4px var(--red); text-underline-offset: 9px; }
 .menu-button { display: none; min-height: 48px; padding: 0 20px; background: var(--black); color: var(--white); font-weight: 600; }
 .menu-button:focus-visible { outline-color: var(--black); }
 
@@ -99,6 +100,30 @@
       from { clip-path: polygon(0 560px, 1400px 0, 100% 0, 100% 100%, 0 100%); }
     }
   }
+}
+
+/* Web, Motion and Art: the coloured top. The page colour shows under the cut, and behind the footer's cut. */
+#root[data-page='motion'] { background: var(--black); }
+#root[data-page='art'] { background: var(--grey); }
+.page-top {
+  --cut-x: 600px;
+  --cut-y: 240px;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: flex-end;
+  gap: 20px 56px;
+  padding: 56px var(--margin) calc(var(--cut-y) + 56px);
+  clip-path: polygon(0 0, 100% 0, 100% calc(100% - var(--cut-y)), var(--cut-x) calc(100% - var(--cut-y)), 0 100%);
+}
+.page-top h1 { padding-top: 0.06em; font-size: clamp(120px, 27vw, 390px); line-height: 0.8; }
+.page-top p { max-width: 15em; padding-bottom: 0.6em; font-size: 24px; line-height: 1.35; }
+.page-top.on-black { color: var(--white); }
+.page-top.on-black h1 { color: var(--red); }
+@media (max-width: 760px) {
+  .page-top { --cut-x: 350px; --cut-y: 140px; padding-top: 28px; padding-bottom: calc(var(--cut-y) + 28px); }
+  .page-top h1 { font-size: 31vw; }
+  .page-top p { padding-bottom: 0; }
 }
 
 /* Home: hero */

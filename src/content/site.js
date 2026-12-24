@@ -8,8 +8,9 @@ export const site = {
 }
 
 export const links = [
-  { label: 'Work', href: '/#work' },
-  { label: 'Art and motion', href: '/#art' },
+  { label: 'Web', href: '/web/' },
+  { label: 'Motion', href: '/motion/' },
+  { label: 'Art', href: '/art/' },
   { label: 'About', href: '/about/' },
   { label: 'Contact', href: '#contact' },
 ]
