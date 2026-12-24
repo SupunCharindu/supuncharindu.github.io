@@ -1,10 +1,11 @@
-import { useCallback, useRef } from 'react'
+import { useCallback, useId, useRef } from 'react'
 import { during } from './ease.js'
 import { RIBBON } from './ribbon.js'
 import useLoop from './useLoop.js'
 
 export default function Unfold({ running }) {
   const svg = useRef(null)
+  const id = useId()
 
   const draw = useCallback((seconds) => {
     const t = seconds % 3.4
@@ -22,10 +23,10 @@ export default function Unfold({ running }) {
     <svg ref={svg} viewBox="0 0 200 242" className="unfold" aria-hidden="true">
       {RIBBON.map((points, i) => (
         <g key={points}>
-          <clipPath id={`ribbon-${i}`}>
+          <clipPath id={`${id}${i}`}>
             <rect height="242" />
           </clipPath>
-          <polygon points={points} clipPath={`url(#ribbon-${i})`} />
+          <polygon points={points} clipPath={`url(#${id}${i})`} />
         </g>
       ))}
     </svg>

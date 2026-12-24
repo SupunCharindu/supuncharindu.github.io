@@ -2,6 +2,9 @@ import { useState } from 'react'
 import { gallery } from '../content/gallery.jsx'
 import { lessMotion } from '../motion/ease.js'
 
+// Pieces that are still coming only show on the Motion page
+const finished = gallery.filter((piece) => !piece.soon)
+
 export default function Gallery() {
   const [running, setRunning] = useState(() => !lessMotion())
 
@@ -14,7 +17,7 @@ export default function Gallery() {
         </button>
       </div>
       <div className="strip" tabIndex="0" role="region" aria-label="Art and motion pieces">
-        {gallery.map(({ name, width, paper, Piece, image, alt }) => (
+        {finished.map(({ name, width, paper, Piece, image, alt }) => (
           <figure key={name} style={{ width }}>
             <div className={`frame paper-${paper}`}>
               {Piece ? <Piece running={running} /> : <img src={image} alt={alt} loading="lazy" />}
